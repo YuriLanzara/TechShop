@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Context>
+    <Resource name="jdbc/techshop"
+              auth="Container"
+              type="javax.sql.DataSource"
+              driverClassName="com.mysql.cj.jdbc.Driver"
+              url="jdbc:mysql://localhost:3306/techshop?useSSL=false&amp;serverTimezone=Europe/Rome"
+              username="root"
+              password="admin123"
+              maxTotal="20"
+              maxIdle="10"
+              maxWaitMillis="-1"/>
+    <ResourceLink name="jdbc/techshop" global="jdbc/techshop" type="javax.sql.DataSource"/>
+</Context>
